@@ -4,7 +4,7 @@
   HTML, XML 등의 마크업 언어들은 문서의 구조를 정의합니다.   
   쉽게 말하면 문서의 골격에 해당하는 부분을 작성하는데 사용
 
-출처: https://blog.cordelia273.space/15 [세상의 모든 지식]
+* 출처: https://blog.cordelia273.space/15 [세상의 모든 지식]
 
 ******
 
