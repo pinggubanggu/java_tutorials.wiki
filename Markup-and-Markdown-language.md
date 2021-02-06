@@ -14,7 +14,7 @@
  특수기호와 문자를 이용한 매우 간단한 구조의 문법을 사용하여 웹에서도 보다 빠르게 컨텐츠를 
  작성하고 보다 직관적으로 인식할 수 있다. 
 
-* 참조링크 : <https://gist.github.com/ihoneymon/652be052a0727ad59601>
+* 자세한 사용법 : <https://gist.github.com/ihoneymon/652be052a0727ad59601>
 
 
 
